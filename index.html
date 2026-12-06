@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Almat Uralbayev — Personal Website</title>
+  <meta name="description" content="Personal website of Almat Uralbayev: education, interests, achievements, projects and future plans.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="#home">AU</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#education" data-i18n="nav_edu">Education</a>
+        <a href="#interests" data-i18n="nav_int">Interests</a>
+        <a href="#achievements" data-i18n="nav_ach">Achievements</a>
+        <a href="#projects" data-i18n="nav_proj">Projects</a>
+        <a href="#future" data-i18n="nav_future">Future</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="kk">KZ</button>
+        <button data-lang="ru">RU</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Student · Future software engineer</p>
+        <h1 data-i18n="hero_title">Hi, I'm Almat Uralbayev</h1>
+        <p class="lead" data-i18n="hero_lead">I study AI-driven software engineering and build useful web and data projects with the help of AI tools.</p>
+        <a class="btn" href="#projects" data-i18n="hero_cta">See my projects</a>
+      </div>
+    </section>
+
+    <section id="about" class="wrap section">
+      <h2 data-i18n="about_h">About me</h2>
+      <p data-i18n="about_p">I am a university student from Kazakhstan. I like turning ideas into working software, and I am learning how to use AI responsibly: write clear prompts, review the generated code, test it and understand every line before using it.</p>
+    </section>
+
+    <section id="education" class="wrap section">
+      <h2 data-i18n="edu_h">Education</h2>
+      <div class="card">
+        <h3 data-i18n="edu_t">Software Engineering (AI-driven)</h3>
+        <p class="muted" data-i18n="edu_u">Kazakh-British Technical University (KBTU), Kazakhstan · 2025 – present</p>
+        <p data-i18n="edu_p">Current course: AI-driven Software Engineering (Fall 2026) — Git team workflow, code review, testing, dashboards, low-code vs code, deployment.</p>
+      </div>
+    </section>
+
+    <section id="interests" class="wrap section">
+      <h2 data-i18n="int_h">Interests</h2>
+      <ul class="chips">
+        <li data-i18n="int_1">AI-assisted programming</li>
+        <li data-i18n="int_2">Web development</li>
+        <li data-i18n="int_3">Data &amp; dashboards</li>
+        <li data-i18n="int_4">Low-code tools</li>
+        <li data-i18n="int_5">Software testing</li>
+      </ul>
+    </section>
+
+    <section id="achievements" class="wrap section">
+      <h2 data-i18n="ach_h">Achievements</h2>
+      <ul class="list">
+        <li data-i18n="ach_1">Built and tested a Smart Campus prototype that checks room availability.</li>
+        <li data-i18n="ach_2">Created a BI dashboard for local market sales data (Excel).</li>
+        <li data-i18n="ach_3">Practised a real team Git workflow: branches, pull requests and code review.</li>
+        <li data-i18n="ach_4">Compared code and low-code approaches, including security risks of AI-generated code.</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <h2 data-i18n="proj_h">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 data-i18n="p1_t">Smart Campus</h3>
+          <p data-i18n="p1_d">A prototype that shows which campus rooms are free and which are busy.</p>
+          <span class="tag">AI · Web</span>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p2_t">Local Market BI Dashboard</h3>
+          <p data-i18n="p2_d">An Excel dashboard that analyses 2025 retail sales: trends, top products and regions.</p>
+          <span class="tag">Excel · Data</span>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p3_t">Code vs Low-code</h3>
+          <p data-i18n="p3_d">A comparison of one feature built by hand and with a low-code tool, with an AI review and a security check.</p>
+          <span class="tag">Research</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="future" class="wrap section">
+      <h2 data-i18n="fut_h">Future plans</h2>
+      <ol class="list">
+        <li data-i18n="fut_1">Finish my degree with a strong portfolio of deployed projects.</li>
+        <li data-i18n="fut_2">Get an internship as a junior software engineer.</li>
+        <li data-i18n="fut_3">Learn cloud deployment, automated testing and secure coding.</li>
+        <li data-i18n="fut_4">Build tools that make education and local business in Kazakhstan easier.</li>
+      </ol>
+    </section>
+
+    <section id="contact" class="wrap section">
+      <h2 data-i18n="con_h">Contact</h2>
+      <p data-i18n="con_p">Write to me — I am happy to talk about projects and internships.</p>
+      <p><a href="mailto:uralbaevalmat804@gmail.com">uralbaevalmat804@gmail.com</a> ·
+         <a href="https://github.com/Almat-Uralbaev" target="_blank" rel="noopener">GitHub</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span data-i18n="foot">© 2026 Almat Uralbayev. Built with AI assistance and reviewed by me.</span></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
